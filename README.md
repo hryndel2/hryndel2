@@ -1,16 +1,14 @@
-## Hi there 👋
+<img src="https://i.ibb.co/d008Qnc6/siluet-lestnitsa-solntse-luchi-sumerki-anime-9fec1.jpg" width="25%" align="right" />
 
-<!--
-**hryndel2/hryndel2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Hello World!
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1000&pause=1000&color=000000&multiline=true&repeat=false&width=700&height=100&lines=Hi!+My+name+is+Alex%2C+I'm+18+years+old.;I've+been+passionate+about+game+development+childhood.;I+know+C%23%2C+React%2C+Python%2C+JavaScript%2C+HTML%2C+and+CSS.)](https://git.io/typing-svg)
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+** Stack**
+```javascript
+const myStack = {
+  languages: ["JavaScript"],
+  mobile: ["React Native", "Expo"],
+  styling: ["Styled-Components", "Tailwind"],
+  backend: ["Node.js"]
+}
